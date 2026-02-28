@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beauty Zone — Косметологічна клініка</title>
+    <link rel="stylesheet" href="./CSS/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-container">
+        <a href="./index.html" class="logo">
+          <svg width="74" height="42">
+            <use href="./Images/symbol-defs.svg#icon-logo"></use>
+          </svg>
+        </a>
+        <nav>
+          <ul class="nav-list">
+            <li><a href="#about" class="nav-link color-blue">Про нас</a></li>
+            <li><a href="#advantages" class="nav-link">Чому ми</a></li>
+            <li><a href="#procedures" class="nav-link">Наші процедури</a></li>
+            <li><a href="#contacts" class="nav-link">Контакти</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <a href="tel:+380960000007">
+            <svg width="32" height="32">
+              <use href="./Images/symbol-defs.svg#icon-phone"></use>
+            </svg>
+          </a>
+          <a href="#">
+            <svg class="header-social-icon" width="32" height="32">
+              <use href="./Images/symbol-defs.svg#icon-facebook"></use>
+            </svg>
+          </a>
+          <a href="#">
+            <svg class="header-social-icon" width="32" height="32">
+              <use href="./Images/symbol-defs.svg#icon-instagram"></use>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-content-wrapper">
+            <p class="hero-label">Косметологічна клініка</p>
+            <h1 class="hero-title">
+              Beauty <br />
+              <span class="hero-blue-text">Zone</span>
+            </h1>
+            <button class="button" type="button" data-modal-open>
+              Замовити дзвінок
+            </button>
+            <p class="hero-caption">
+              Запишись та отримай безкоштовну консультацію нашого косметолога
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="section about-section" id="about">
+        <div class="container about-container">
+          <div class="about-content">
+            <h2 class="about-title">
+              Перевтілюйтесь <br />
+              в <span class="accent">Beauty Zone!</span>
+            </h2>
+            <p class="about-text">
+              Наша косметологічна клініка пропонує вам професійні послуги з
+              догляду за шкірою обличчя та тіла.
+            </p>
+            <p class="about-text">
+              В <strong class="brand-dark">Beauty Zone</strong> ми гарантуємо
+              найвищі стандарти якості та приємний сервіс. Наші косметологічні
+              процедури та препарати допоможуть вам підтримувати свою красу та
+              молодість. З нами краса назавжди!
+            </p>
+          </div>
+          <div class="about-images">
+            <img
+              class="about-img img-before"
+              src="./Images/photo-before.jpg"
+              alt="До нанесення"
+            />
+            <img
+              class="about-img img-after"
+              src="./Images/photo-after.jpg"
+              alt="Після нанесення"
+            />
+
+            <svg class="about-star star-1" width="40" height="40">
+              <use href="./Images/symbol-defs.svg#icon-star-1"></use>
+            </svg>
+
+            <svg class="about-star star-2" width="40" height="40">
+              <use href="./Images/symbol-defs.svg#icon-star-2"></use>
+            </svg>
+
+            <svg class="about-star star-3" width="16" height="16">
+              <use href="./Images/symbol-defs.svg#icon-star-3"></use>
+            </svg>
+          </div>
+        </div>
+      </section>
+      <section class="adv-section" id="advantages">
+        <div class="container">
+          <h2 class="adv-main-title">
+            Чому люди <br />
+            <span class="accent-color">обирають нас</span>
+          </h2>
+          <ul class="adv-cards-list">
+            <li class="adv-card-item">
+              <div class="adv-icon-box">
+                <svg class="advantages-icon" width="48" height="48">
+                  <use href="./Images/symbol-defs.svg#icon-atom"></use>
+                </svg>
+              </div>
+              <p class="adv-card-descr">
+                Всі наші косметологи мають <br />
+                вищу медичну освіту <br />
+                та стаж роботи від 5 років
+              </p>
+            </li>
+
+            <li class="adv-card-item">
+              <div class="adv-icon-box">
+                <svg class="advantages-icon" width="48" height="48">
+                  <use href="./Images/symbol-defs.svg#icon-bottle"></use>
+                </svg>
+              </div>
+              <p class="adv-card-descr">
+                Використовуємо тільки <br />
+                професійне обладнання та <br />
+                косметику, перевірену часом
+              </p>
+            </li>
+
+            <li class="adv-card-item">
+              <div class="adv-icon-box">
+                <svg class="advantages-icon" width="48" height="48">
+                  <use href="./Images/symbol-defs.svg#icon-crown"></use>
+                </svg>
+              </div>
+              <p class="adv-card-descr">
+                Наша мета - підкреслити <br />
+                переваги та приховати <br />
+                недоліки, а не переробити
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="procedures-section" id="procedures">
+        <div class="container">
+          <h2 class="procedures-title">
+            Наші <span class="accent-color">процедури</span>
+          </h2>
+          <div class="procedures-container">
+            <button class="slider-button" type="button">←</button>
+            <ul class="procedures-list">
+              <li class="procedures-item">
+                <article class="procedure-card">
+                  <img
+                    src="./Images/Mask group.jpg"
+                    alt="Маски для обличчя"
+                    class="procedure-image"
+                  />
+                  <h3 class="procedure-text">
+                    Маски <br />
+                    для обличчя
+                  </h3>
+                </article>
+              </li>
+
+              <li class="procedures-item">
+                <article class="procedure-card">
+                  <img
+                    src="./Images/Mask group 2.jpg"
+                    alt="Ін'єкції для обличчя"
+                    class="procedure-image"
+                  />
+                  <h3 class="procedure-text">
+                    Ін'єкції <br />
+                    для обличчя
+                  </h3>
+                </article>
+              </li>
+
+              <li class="procedures-item">
+                <article class="procedure-card">
+                  <img
+                    src="./Images/Mask group 3.jpg"
+                    alt="Очищення обличчя"
+                    class="procedure-image"
+                  />
+                  <h3 class="procedure-text">
+                    Очищення <br />
+                    обличчя
+                  </h3>
+                </article>
+              </li>
+            </ul>
+            <button class="slider-button" type="button">→</button>
+          </div>
+        </div>
+        <div class="pagination">
+          <span class="pagination-dot active"></span>
+          <span class="pagination-dot"></span>
+          <span class="pagination-dot"></span>
+        </div>
+      </section>
+      <section class="contact-section" id="contacts">
+        <div class="container">
+          <h2 class="contact-title">
+            Як нас <span class="accent-color">знайти</span>
+          </h2>
+          <div class="contact-container">
+            <div class="contact-map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2543.7989048567497!2d30.43731641263477!3d50.3889471714619!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4c911ac7b142d%3A0x2071164a7a0747c8!2z0LLRg9C70LjRhtGPINCo0LXQstGH0LXQvdC60LAsIDUsINCa0LjRl9CyLCAwMjAwMA!5e0!3m2!1suk!2sua!4v1766957325333!5m2!1suk!2sua"
+                width="600"
+                height="481"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <div class="contact-form-container">
+              <p class="form-text">
+                Запишіться <span class="accent-color">безкоштовно</span> та
+                отримайте подарунок
+              </p>
+              <form class="contact-form" autocomplete="off">
+                <input
+                  class="form-input"
+                  type="text"
+                  name="user-name"
+                  placeholder="Ваше ім'я та прізвище"
+                  required
+                  pattern="^\s*(\S+\s+\S+)\s*$"
+                />
+                <input
+                  class="form-input"
+                  type="tel"
+                  name="user-tel"
+                  placeholder="Ваш номер телефону"
+                  required
+                  pattern="^\+380\d{9}$"
+                  title="Формат має бути +380 і далі 9 цифр"
+                />
+                <input
+                  class="form-input"
+                  type="email"
+                  name="user-email"
+                  placeholder="Ваша електронна пошта"
+                  required
+                />
+                <button class="button form-button" type="submit">
+                  Записатися безкоштовно
+                </button>
+                <p class="form-terms">
+                  Натискаючи на кнопку я погоджуюся <br />
+                  <a class="form-terms-link" href="#"
+                    >з політикою конфіденційності</a
+                  >
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-container">
+          <nav class="footer-nav">
+            <a href="./index.html">
+              <svg class="footer-logo-icon" width="114" height="40">
+                <use href="./Images/symbol-defs.svg#icon-logo"></use>
+              </svg>
+            </a>
+          </nav>
+          <ul class="footer-menu">
+            <li><a class="footer-link" href="#about">Про нас</a></li>
+            <li><a class="footer-link" href="#advantages">Чому ми</a></li>
+            <li>
+              <a class="footer-link" href="#procedures">Наші процедури</a>
+            </li>
+            <li><a class="footer-link" href="#contacts">Контакти</a></li>
+          </ul>
+
+          <address class="footer-address">
+            <div class="address-contacts">
+              <a class="address-link" href="tel:+380960000007"
+                >+ 38 (096) 000 00 07</a
+              >
+              <a class="address-link" href="mailto:beautzone@gmail.com"
+                >beautzone@gmail.com</a
+              >
+              <a class="address-link" href="#" target="_blank"
+                >Україна, м. Київ, <br />
+                вул. Тараса Шевченка 5</a
+              >
+            </div>
+            <div class="footer-socials">
+              <a href="tel:+380960000007" target="_blank">
+                <svg class="footer-social-icon" width="42" height="42">
+                  <use href="./Images/symbol-defs.svg#icon-phone"></use>
+                </svg>
+              </a>
+              <a href="#" target="_blank">
+                <svg class="footer-social-icon" width="42" height="42">
+                  <use href="./Images/symbol-defs.svg#icon-facebook"></use>
+                </svg>
+              </a>
+              <a href="#" target="_blank">
+                <svg class="footer-social-icon" width="42" height="42">
+                  <use href="./Images/symbol-defs.svg#icon-instagram"></use>
+                </svg>
+              </a>
+            </div>
+          </address>
+
+          <div class="footer-legal">
+            <a class="footer-link" href="#">Політика конфіденційності</a>
+            <p class="copyright">&copy; 2022 Дані захищені</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="backdrop is-hidden" data-modal>
+      <div class="modal">
+        <h2 class="modal-title">Замовити дзвінок</h2>
+        <form class="modal-form" autocomplete="off">
+          <input
+            class="form-input"
+            type="text"
+            name="user-name"
+            placeholder="Ім'я та Прізвище"
+            required
+            pattern="^\s*(\S+\s+\S+)\s*$"
+          />
+          <input
+            class="form-input"
+            type="tel"
+            name="user-tel"
+            placeholder="Телефон"
+            required
+            pattern="^\+380\d{9}$"
+            title="Формат має бути +380 і далі 9 цифр"
+          />
+          <input
+            class="form-input"
+            type="email"
+            name="user-email"
+            placeholder="Електронна пошта"
+            required
+          />
+          <button class="button" type="submit">Замовити дзвінок</button>
+        </form>
+        <button class="modal-close" type="button" data-modal-close>
+          &times;
+        </button>
+      </div>
+    </div>
+    .
+    <script src="./JS/modal.js"></script>
+  </body>
+</html>
